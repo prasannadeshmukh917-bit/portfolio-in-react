@@ -1,16 +1,18 @@
-import { useState } from 'react'
 import './App.css'
-import Contact from './components/contact'
 import Navbar from './components/navbar'
 import Contact from './components/contact'
+import Home from './components/home'
 
 function App() {
  
 
   return (
     <div>
+
       <Navbar />
+      <Home />
       <Contact />
+      
     </div>
   )
 }
