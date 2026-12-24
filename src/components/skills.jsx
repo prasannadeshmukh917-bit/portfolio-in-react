@@ -6,7 +6,7 @@ function Skills() {
       <p className="section-subtitle">
         Technologies I work with
       </p>
-
+      
       <div className="skills-container">
         <div className="skill-card">
           <h3>Frontend</h3>
