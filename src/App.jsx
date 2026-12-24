@@ -1,9 +1,10 @@
 import './App.css'
 import Navbar from './components/navbar'
-import Contact from './components/contact'
 import Home from './components/home'
+import About from './components/about'
 import Skills from './components/skills'
 import Projects from './components/projects'
+import Contact from './components/contact'
 
 function App() {
  
@@ -12,6 +13,7 @@ function App() {
     <div>
       <Navbar />
       <Home />
+      <About />
       <Skills />
       <Projects /> 
       <Contact />  
