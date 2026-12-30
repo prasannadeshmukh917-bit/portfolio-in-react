@@ -15,6 +15,7 @@ function Skills() {
             <li>CSS</li>
             <li>JavaScript</li>
             <li>Bootstrap</li>
+            <li>React</li>
           </ul>
         </div>
 
