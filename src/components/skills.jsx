@@ -25,7 +25,7 @@ function Skills() {
             <li>Node.js</li>
             <li>Express.js</li>
             <li>PHP</li>
-            <li>Momgo DB</li>
+            <li>Mongo DB</li>
           </ul>
         </div>
 
