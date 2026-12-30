@@ -6,7 +6,7 @@ function Home() {
     <section class="home" id="home">
   <div class="home-content">
     <h3>Hello, I’m</h3>
-    <h1>Prasanna</h1>
+    <h1>Prasanna Deshmukh</h1>
     <h2>Web Developer | Designer</h2>
     <p>
       I create modern, responsive and user-friendly websites.
